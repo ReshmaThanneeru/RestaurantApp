@@ -1,0 +1,179 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+h2{
+    text-decoration: underline;
+    margin: 5px;
+    padding: 10px;
+    text-align: center;
+    color: rgb(252, 103, 49);
+}
+.container-details{
+    box-shadow: 0 0 10px black;
+    padding: 10px;
+    font-size: 20px;
+    background-color: rgb(231, 219, 219);
+}
+#paragraph{
+    padding: 10px;
+    box-shadow: 0 0 5px black;
+}
+h3{
+    color: rgb(246, 241, 246);
+    padding: 10px;
+    margin: 0px;
+    font-size: 40px;
+    background-color:rgb(165, 5, 165) ;
+
+}
+.menu-details-section{
+    background-color: rgb(75, 166, 166);
+    padding: 10px;
+    margin: 5px;
+}
+.menu-details-section summary{
+    color: rgb(173, 1, 92);
+    padding: 10px;
+    font-size: 32px;
+}
+.food-section
+{
+   box-shadow: 0 0 10px black;
+   width: 310px;
+   margin: 5px;
+   padding: 5px;
+   border-radius: 10px;
+   display: inline-flex;
+
+  }
+.food-section h4{
+    color: rgb(239, 244, 242);
+    padding: 10px;
+    margin: 0px;
+    font-size: 28px;
+}
+.food-section img{
+    height: 200px;
+    width: 250px;
+    box-shadow: 0 0 10px white;
+    border-radius: 20px;
+    padding: 10px;
+    margin: 10px;
+      
+}
+.food-section p{
+    text-align: center;
+    margin: 0px;
+    padding: 10px;
+}
+.require{
+        font-size: 20px;
+}  
+button{
+    margin: 10px;
+    padding: 10px;
+    border: none;
+    font-size: 20px;
+    width: 250px;
+    background: linear-gradient(45deg,rgb(163, 118, 196),rgb(157, 137, 101));
+    cursor: pointer;
+    box-shadow: 0 0 10px black;
+    border-radius: 10px;
+}
+.veg-section{
+    justify-content: center;
+    box-shadow: 0 0 10px black;
+    padding: 5px;
+    border-radius: 10px;
+   list-style-type: none;
+   margin: 10px;
+}
+.need{
+    flex-direction: row;
+    display: flex;
+    margin: 10px;
+    padding: 10px;
+}
+#btn-btn{
+    margin: 50px;
+    padding: 10px;
+    box-shadow: 0 0 10px black;
+    border-radius: 20px;
+    color: black;
+    cursor: pointer;
+    background:linear-gradient(45deg,rgb(64, 64, 122),white);
+    width: 70%;
+
+}
+.paragraph{
+    text-align: center;
+    font-size: 20px;
+}
+.veg-section h4{
+    color: rgb(239, 244, 242);
+    padding: 10px;
+    margin: 0px;
+    font-size: 28px;
+
+}
+.veg-section img{
+    height: 200px;
+    width: 200px;
+    box-shadow: 0 0 10px white;
+    border-radius: 20px;
+    padding: 10px;
+    margin: 10px;
+}
+.need2{
+    box-shadow: 0 0 10px white;
+    border-radius: 20px;
+    padding: 10px;
+    margin: 10px;
+    font-size: 22px;
+    width:80%;
+    height: 200px;
+}
+.container{
+    background-color: rgb(86, 178, 178);
+    padding: 10px;
+    margin: 5px;
+}
+.demo{
+    font-size: 30px;
+    color: #ad015c;
+}
+.main-nav-bar{
+    display: flex;
+    justify-content: space-between;
+    margin: 0px;
+    background: linear-gradient(45deg,rgb(95, 95, 196),rgb(6, 124, 31));
+}   
+.main-nav-bar h1{
+        color: rgb(118, 7, 7);
+        margin: 0px;
+        padding: 10px;
+        
+}
+.main-nav-bar ul li{
+    list-style-type: none;
+    display: inline-flex;
+    padding: 10px;
+    justify-content: center;
+    
+    
+}
+.main-nav-bar ul li a{
+    align-items: center;
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+    font-size: 20px;
+}
+.main-nav-bar ul li a:hover{
+    text-decoration: underline;
+    color: rgb(41, 9, 139);
+    cursor: pointer;
+}
+
+
